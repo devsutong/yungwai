@@ -3,35 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rental Listings</title>
+    <title>YungWai | Find Your Next Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <header>
-        <div class="logo">RentFinder</div>
-        <a href="submit.html" class="cta-button">List Your Property</a>
+        <div class="logo">
+            <i class="ri-home-smile-2-fill"></i> YungWai
+        </div>
+        <nav>
+            <a href="submit.html" class="cta-button primary">
+                <i class="ri-add-line"></i> List Property
+            </a>
+        </nav>
     </header>
 
     <main>
-        <section class="filters">
-            <div class="filter-group">
-                <label>City</label>
-                <select id="citySelect"><option value="">Select City</option></select>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Discover your perfect rental</h1>
+                <p>Search standard rooms, houses, and apartments in your area.</p>
+                
+                <div class="filters-card">
+                    <div class="filter-group">
+                        <label><i class="ri-building-line"></i> City</label>
+                        <div class="select-wrapper">
+                            <select id="citySelect">
+                                <option value="">Select City</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <label><i class="ri-map-pin-line"></i> Town</label>
+                        <div class="select-wrapper">
+                            <select id="townSelect" disabled>
+                                <option value="">Select Town</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <label><i class="ri-community-line"></i> Locality</label>
+                        <div class="select-wrapper">
+                            <select id="localitySelect" disabled>
+                                <option value="">Select Locality</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="filter-group">
+                        <label><i class="ri-pushpin-line"></i> Area</label>
+                        <div class="select-wrapper">
+                            <select id="areaSelect" disabled>
+                                <option value="">Select Area</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="filter-actions">
+                        <button id="resetBtn" title="Reset Filters"><i class="ri-refresh-line"></i></button>
+                    </div>
+                </div>
             </div>
-            <div class="filter-group">
-                <label>Town</label>
-                <select id="townSelect" disabled><option value="">Select Town</option></select>
-            </div>
-            <div class="filter-group">
-                <label>Locality</label>
-                <select id="localitySelect" disabled><option value="">Select Locality</option></select>
-            </div>
-            <div class="filter-group">
-                <label>Area</label>
-                <select id="areaSelect" disabled><option value="">Select Area</option></select>
-            </div>
-            <button id="resetBtn">Reset Filters</button>
         </section>
 
         <section id="listingsContainer" class="listings-grid">

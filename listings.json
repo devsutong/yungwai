@@ -3,45 +3,320 @@
     "id": 101,
     "city": "Shillong",
     "town": "Laitumkhrah",
-    "locality": "Near Don Bosco",
-    "area": "Main Road",
+    "locality": "Nongrim Hills",
+    "area": "Near NEC Secretariat",
     "type": "Room",
-    "rent": "₹5,000/month",
-    "description": "Single room with attached bath, 24/7 water.",
+    "rent": "₹6,500/month",
+    "description": "Spacious single room for students, attached bathroom, includes water.",
     "images": [
-      "https://placehold.co/600x400/2563eb/FFF?text=Laitumkhrah+Room+1",
-      "https://placehold.co/600x400/1e40af/FFF?text=Laitumkhrah+Kitchen+2",
-      "https://placehold.co/600x400/60a5fa/FFF?text=Laitumkhrah+Bath+3"
+      "https://placehold.co/600x400/2563eb/FFF?text=Laitumkhrah+Bedroom",
+      "https://placehold.co/600x400/1e40af/FFF?text=Attached+Washroom",
+      "https://placehold.co/600x400/60a5fa/FFF?text=Study+Area"
     ],
-    "contact": "Bah Lyngdoh - 9876543210"
+    "contact": "Kong Mary - 9876543210"
   },
   {
     "id": 102,
-    "city": "Shillong",
-    "town": "Polo",
-    "locality": "Lawmali",
-    "area": "Lane 3",
+    "city": "Jowai",
+    "town": "Ladthadlaboh",
+    "locality": "Main Road",
+    "area": "Near Presbyterian Church",
     "type": "House",
-    "rent": "₹12,000/month",
-    "description": "2BHK, parking available, sunny location.",
+    "rent": "₹10,000/month",
+    "description": "2BHK Assam-type house, parking available, sunny location.",
     "images": [
-       "https://placehold.co/600x400/166534/FFF?text=Polo+House+Front+1",
-       "https://placehold.co/600x400/15803d/FFF?text=Polo+Living+Room+2"
+      "https://placehold.co/600x400/166534/FFF?text=Jowai+House+Front",
+      "https://placehold.co/600x400/15803d/FFF?text=Living+Room",
+      "https://placehold.co/600x400/86efac/333?text=Kitchen"
     ],
-    "contact": "Kong Mary - 9123456780"
+    "contact": "Ma Phawa - 8765432109"
   },
   {
     "id": 103,
-    "city": "Guwahati",
-    "town": "Ganeshguri",
-    "locality": "Christian Basti",
-    "area": "GS Road",
+    "city": "Shillong",
+    "town": "Malki",
+    "locality": "Malki Point",
+    "area": "Upper Malki",
     "type": "Flat",
     "rent": "₹15,000/month",
-    "description": "3BHK fully furnished apartment.",
+    "description": "3BHK flat with balcony view, geyser installed, roadside.",
     "images": [
-        "https://placehold.co/600x400/ea580c/FFF?text=Guwahati+Flat+1"
+      "https://placehold.co/600x400/ea580c/FFF?text=Malki+Flat+Exterior",
+      "https://placehold.co/600x400/c2410c/FFF?text=Master+Bedroom",
+      "https://placehold.co/600x400/fdba74/333?text=Balcony+View"
     ],
-    "contact": "Mr. Das - 8877665544"
+    "contact": "Bah Khongwir - 7654321098"
+  },
+  {
+    "id": 104,
+    "city": "Shillong",
+    "town": "Nongthymmai",
+    "locality": "Lawjynriew",
+    "area": "Near Fire Brigade",
+    "type": "Room",
+    "rent": "₹4,500/month",
+    "description": "Budget single room, shared bathroom, ideal for bachelors.",
+    "images": [
+      "https://placehold.co/600x400/4f46e5/FFF?text=Nongthymmai+Room",
+      "https://placehold.co/600x400/4338ca/FFF?text=Shared+Space",
+      "https://placehold.co/600x400/a5b4fc/333?text=Entrance"
+    ],
+    "contact": "Kong Lamare - 6543210987"
+  },
+  {
+    "id": 105,
+    "city": "Jowai",
+    "town": "Iawmusiang",
+    "locality": "Market Area",
+    "area": "Stand Jeep",
+    "type": "Room",
+    "rent": "₹5,000/month",
+    "description": "Double room, close to market, 24/7 water supply.",
+    "images": [
+      "https://placehold.co/600x400/059669/FFF?text=Iawmusiang+Room",
+      "https://placehold.co/600x400/047857/FFF?text=Window+View",
+      "https://placehold.co/600x400/6ee7b7/333?text=Storage+Area"
+    ],
+    "contact": "Ma Kyndiah - 5432109876"
+  },
+  {
+    "id": 106,
+    "city": "Shillong",
+    "town": "Laban",
+    "locality": "Red Cross",
+    "area": "Last Stop",
+    "type": "House",
+    "rent": "₹12,000/month",
+    "description": "Ground floor 2BHK, tiled flooring, safe neighborhood.",
+    "images": [
+      "https://placehold.co/600x400/db2777/FFF?text=Laban+House",
+      "https://placehold.co/600x400/be185d/FFF?text=Dining+Hall",
+      "https://placehold.co/600x400/fbcfe8/333?text=Washroom"
+    ],
+    "contact": "Bah Thangkhiew - 4321098765"
+  },
+  {
+    "id": 107,
+    "city": "Shillong",
+    "town": "Mawlai",
+    "locality": "Phudmuri",
+    "area": "Bus Stand",
+    "type": "Flat",
+    "rent": "₹8,000/month",
+    "description": "1BHK self-contained unit, separate meter, bike parking.",
+    "images": [
+      "https://placehold.co/600x400/7c3aed/FFF?text=Mawlai+Unit",
+      "https://placehold.co/600x400/6d28d9/FFF?text=Kitchenette",
+      "https://placehold.co/600x400/ddd6fe/333?text=Parking+Spot"
+    ],
+    "contact": "Kong Nongkynrih - 3210987654"
+  },
+  {
+    "id": 108,
+    "city": "Jowai",
+    "town": "Caroline Colony",
+    "locality": "Near SP Office",
+    "area": "Quiet Lane",
+    "type": "House",
+    "rent": "₹9,500/month",
+    "description": "Independent house, 2 bedrooms, large compound.",
+    "images": [
+      "https://placehold.co/600x400/d97706/FFF?text=Caroline+Colony+House",
+      "https://placehold.co/600x400/b45309/FFF?text=Compound",
+      "https://placehold.co/600x400/fcd34d/333?text=Veranda"
+    ],
+    "contact": "Ma Rymbai - 2109876543"
+  },
+  {
+    "id": 109,
+    "city": "Shillong",
+    "town": "Police Bazar",
+    "locality": "Jail Road",
+    "area": "Opposite Hotel Polo",
+    "type": "Flat",
+    "rent": "₹20,000/month",
+    "description": "Premium 2BHK furnished apartment in city center.",
+    "images": [
+      "https://placehold.co/600x400/2563eb/FFF?text=PB+Apartment",
+      "https://placehold.co/600x400/1d4ed8/FFF?text=Furnished+Living",
+      "https://placehold.co/600x400/93c5fd/333?text=City+View"
+    ],
+    "contact": "Mr. Agarwal - 1098765432"
+  },
+  {
+    "id": 110,
+    "city": "Shillong",
+    "town": "Rynjah",
+    "locality": "RR Colony",
+    "area": "Near Market",
+    "type": "House",
+    "rent": "₹14,000/month",
+    "description": "3BHK, wooden flooring, sunny rooms, car parking.",
+    "images": [
+      "https://placehold.co/600x400/0891b2/FFF?text=Rynjah+House",
+      "https://placehold.co/600x400/0e7490/FFF?text=Wooden+Floors",
+      "https://placehold.co/600x400/a5f3fc/333?text=Garden+Area"
+    ],
+    "contact": "Bah Lyngwa - 9988776655"
+  },
+  {
+    "id": 111,
+    "city": "Jowai",
+    "town": "Khimusniang",
+    "locality": "Upper Khimusniang",
+    "area": "Near School",
+    "type": "Room",
+    "rent": "₹3,500/month",
+    "description": "Single room, cheap rent, Indian style toilet shared.",
+    "images": [
+      "https://placehold.co/600x400/475569/FFF?text=Khimusniang+Room",
+      "https://placehold.co/600x400/334155/FFF?text=Simple+Bed",
+      "https://placehold.co/600x400/cbd5e1/333?text=Corridor"
+    ],
+    "contact": "Kong Lato - 8877665544"
+  },
+  {
+    "id": 112,
+    "city": "Shillong",
+    "town": "Upper Shillong",
+    "locality": "3rd Mile",
+    "area": "Near Elephant Falls",
+    "type": "House",
+    "rent": "₹11,000/month",
+    "description": "Scenic view, 2BHK, away from city noise, running water.",
+    "images": [
+      "https://placehold.co/600x400/65a30d/FFF?text=Upper+Shillong+View",
+      "https://placehold.co/600x400/4d7c0f/FFF?text=Cottage+Exterior",
+      "https://placehold.co/600x400/bef264/333?text=Living+Area"
+    ],
+    "contact": "Bah Kharbuli - 7766554433"
+  },
+  {
+    "id": 113,
+    "city": "Shillong",
+    "town": "Pohkseh",
+    "locality": "North Pohkseh",
+    "area": "Children's Park",
+    "type": "Flat",
+    "rent": "₹9,000/month",
+    "description": "Newly constructed 1BHK, modern fittings, secure gate.",
+    "images": [
+      "https://placehold.co/600x400/dc2626/FFF?text=Pohkseh+Building",
+      "https://placehold.co/600x400/b91c1c/FFF?text=Modern+Kitchen",
+      "https://placehold.co/600x400/fca5a5/333?text=Bedroom+1"
+    ],
+    "contact": "Kong Syiem - 6655443322"
+  },
+  {
+    "id": 114,
+    "city": "Jowai",
+    "town": "Panaliar",
+    "locality": "Lower Panaliar",
+    "area": "River View",
+    "type": "House",
+    "rent": "₹7,000/month",
+    "description": "Assam type house, 2 small bedrooms, cozy.",
+    "images": [
+      "https://placehold.co/600x400/9333ea/FFF?text=Panaliar+Cottage",
+      "https://placehold.co/600x400/7e22ce/FFF?text=Wood+Interiors",
+      "https://placehold.co/600x400/d8b4fe/333?text=Front+Door"
+    ],
+    "contact": "Ma Laloo - 5544332211"
+  },
+  {
+    "id": 115,
+    "city": "Shillong",
+    "town": "Jaiaw",
+    "locality": "Jaiaw Laitdom",
+    "area": "Near Presbyterian",
+    "type": "House",
+    "rent": "₹16,000/month",
+    "description": "Large 3BHK heritage style house, compound parking.",
+    "images": [
+      "https://placehold.co/600x400/ca8a04/FFF?text=Jaiaw+Heritage",
+      "https://placehold.co/600x400/a16207/FFF?text=Big+Hall",
+      "https://placehold.co/600x400/fde047/333?text=Courtyard"
+    ],
+    "contact": "Bah Tariang - 4433221100"
+  },
+  {
+    "id": 116,
+    "city": "Shillong",
+    "town": "Mawpat",
+    "locality": "Block 1",
+    "area": "BSF Camp Road",
+    "type": "Room",
+    "rent": "₹4,000/month",
+    "description": "Single room with sink, common toilet, quiet area.",
+    "images": [
+      "https://placehold.co/600x400/4b5563/FFF?text=Mawpat+Room",
+      "https://placehold.co/600x400/374151/FFF?text=Cooking+Corner",
+      "https://placehold.co/600x400/9ca3af/333?text=Window"
+    ],
+    "contact": "Kong Mawlong - 3322110099"
+  },
+  {
+    "id": 117,
+    "city": "Jowai",
+    "town": "Dulong",
+    "locality": "Main Street",
+    "area": "Near Playground",
+    "type": "Flat",
+    "rent": "₹8,500/month",
+    "description": "First floor 2BHK, recently painted, good water supply.",
+    "images": [
+      "https://placehold.co/600x400/0f766e/FFF?text=Dulong+Flat",
+      "https://placehold.co/600x400/0d9488/FFF?text=Living+Space",
+      "https://placehold.co/600x400/5eead4/333?text=Balcony"
+    ],
+    "contact": "Ma Shullai - 2211009988"
+  },
+  {
+    "id": 118,
+    "city": "Shillong",
+    "town": "Laitumkhrah",
+    "locality": "Upland Road",
+    "area": "Near Beat House",
+    "type": "Room",
+    "rent": "₹7,500/month",
+    "description": "Large double room, attached bath, kitchen slab.",
+    "images": [
+      "https://placehold.co/600x400/be123c/FFF?text=Upland+Room",
+      "https://placehold.co/600x400/9f1239/FFF?text=Attached+Bath",
+      "https://placehold.co/600x400/fda4af/333?text=Kitchen+Slab"
+    ],
+    "contact": "Bah Warjri - 1100998877"
+  },
+  {
+    "id": 119,
+    "city": "Shillong",
+    "town": "Golf Links",
+    "locality": "Polo Hills",
+    "area": "Golf View",
+    "type": "House",
+    "rent": "₹22,000/month",
+    "description": "Luxury bungalow portion, 2BHK, fireplace, car park.",
+    "images": [
+      "https://placehold.co/600x400/1e293b/FFF?text=Golf+Links+House",
+      "https://placehold.co/600x400/0f172a/FFF?text=Fireplace",
+      "https://placehold.co/600x400/94a3b8/333?text=Lawn"
+    ],
+    "contact": "Mrs. Kharkongor - 9900887766"
+  },
+  {
+    "id": 120,
+    "city": "Jowai",
+    "town": "New Hill",
+    "locality": "DC Office Road",
+    "area": "Top Floor",
+    "type": "Flat",
+    "rent": "₹11,000/month",
+    "description": "Sunny 2BHK flat, top floor, huge terrace access.",
+    "images": [
+      "https://placehold.co/600x400/c026d3/FFF?text=New+Hill+Flat",
+      "https://placehold.co/600x400/a21caf/FFF?text=Terrace",
+      "https://placehold.co/600x400/e879f9/333?text=Bedroom+View"
+    ],
+    "contact": "Ma Challam - 8800776655"
   }
 ]
