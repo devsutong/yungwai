@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental Listings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">RentFinder</div>
+        <a href="submit.html" class="cta-button">List Your Property</a>
+    </header>
+
+    <main>
+        <section class="filters">
+            <div class="filter-group">
+                <label>City</label>
+                <select id="citySelect"><option value="">Select City</option></select>
+            </div>
+            <div class="filter-group">
+                <label>Town</label>
+                <select id="townSelect" disabled><option value="">Select Town</option></select>
+            </div>
+            <div class="filter-group">
+                <label>Locality</label>
+                <select id="localitySelect" disabled><option value="">Select Locality</option></select>
+            </div>
+            <div class="filter-group">
+                <label>Area</label>
+                <select id="areaSelect" disabled><option value="">Select Area</option></select>
+            </div>
+            <button id="resetBtn">Reset Filters</button>
+        </section>
+
+        <section id="listingsContainer" class="listings-grid">
+            </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+[
+  {
+    "id": 101,
+    "city": "Shillong",
+    "town": "Laitumkhrah",
+    "locality": "Near Don Bosco",
+    "area": "Main Road",
+    "type": "Room",
+    "rent": "₹5,000/month",
+    "description": "Single room with attached bath, 24/7 water.",
+    "images": [
+      "https://placehold.co/600x400/2563eb/FFF?text=Laitumkhrah+Room+1",
+      "https://placehold.co/600x400/1e40af/FFF?text=Laitumkhrah+Kitchen+2",
+      "https://placehold.co/600x400/60a5fa/FFF?text=Laitumkhrah+Bath+3"
+    ],
+    "contact": "Bah Lyngdoh - 9876543210"
+  },
+  {
+    "id": 102,
+    "city": "Shillong",
+    "town": "Polo",
+    "locality": "Lawmali",
+    "area": "Lane 3",
+    "type": "House",
+    "rent": "₹12,000/month",
+    "description": "2BHK, parking available, sunny location.",
+    "images": [
+       "https://placehold.co/600x400/166534/FFF?text=Polo+House+Front+1",
+       "https://placehold.co/600x400/15803d/FFF?text=Polo+Living+Room+2"
+    ],
+    "contact": "Kong Mary - 9123456780"
+  },
+  {
+    "id": 103,
+    "city": "Guwahati",
+    "town": "Ganeshguri",
+    "locality": "Christian Basti",
+    "area": "GS Road",
+    "type": "Flat",
+    "rent": "₹15,000/month",
+    "description": "3BHK fully furnished apartment.",
+    "images": [
+        "https://placehold.co/600x400/ea580c/FFF?text=Guwahati+Flat+1"
+    ],
+    "contact": "Mr. Das - 8877665544"
+  }
+]
